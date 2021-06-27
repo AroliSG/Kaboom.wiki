@@ -28,5 +28,19 @@
   - bumpFoot - If hit ground
 
 > non-player has only 3 collision events, they were specified above. Also apply for IsBumped Event.
+> collision and gravity are automatic assigned to non-player and player.
 
+
+# `Usage`
+
+```
+   local c = UI.Kaboom ({
+       id = "myfirst2dgame"
+       Size = VectorScreen (700,500)
+       loadRoot = "kaboom/blocks/"
+   });
+
+- loadRoot (string) - Load the sub-roots
+- plugins (array) - add a custom event
+```
 
