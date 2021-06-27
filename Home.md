@@ -8,8 +8,8 @@
   - .on (event, callback);
   - .move2d (Number Speed X);
   - .Jump (Number Speed Y)
-  - .action (callback (onKey));
-     - `onKey.createKey (key, callback)`
+  - .action (callback (component));
+     - `component.createKey (key, callback)`
 
 > Player.on Events
   - IsGrounded (); - If is on ground
