@@ -23,11 +23,10 @@
   - bumpRight 
     - `non-player`
   - bumpBody0 
-    - `non-player`
   - bumpHead
   - bumpFoot - If hit ground
 
-> non-player has only 3 collision events, they were specified above. Also apply for IsBumped Event.
+> non-player has only 2 collision events, they were specified above. Also apply for IsBumped Event.
 > collision and gravity are automatic assigned to non-player and player.
 
 
