@@ -5,7 +5,7 @@
   - addEntity
   - getTag
 
-# Entities
+# obj
 ##### Functions
   - .move2d (Integer);
   - .Jump (Integer);
@@ -13,7 +13,6 @@
   - .remove ();
 
 ##### Events
-
   - .collides (event, callback);
   - .action (callback);
      - Key (event, callback)
@@ -21,14 +20,14 @@
      - entity
 
 
-### Entity.collides Entry List
+### obj.collides Entry List
  - bumpLeft
  - bumpRight 
  - bumpBody
  - bumpHead
  - bumpFoot
 
-### Entity.props Event
+### obj.props Event
  - .getIsJumpingStatus ();
  - .getIsMovingStatus  ();
  - .getIsDestroyedStatus ();
