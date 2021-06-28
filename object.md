@@ -19,4 +19,23 @@ obj.action (function () {
 });
 ```
 
-# 
+# obj.exists & obj.Is
+#### check if obj exists & if obj has certain tag (s). Only available inside event obj.collides 
+```
+obj.collides ("bumpFoot", function (obj) {
+    if (obj.Is ("enemy") && obj.exists ()) 
+       Console.Print ("Working!");
+    }
+}); 
+```
+
+# obj.remove ();
+#### remove the game obj specified from canvas.
+```
+obj.collides ("bumpBody", function (obj) {
+    if (obj.Is ("enemy") && obj.exists ()) {                                              
+        obj.remove ();  
+        Console.Print ("obj enemy was removed from canvas.");     
+    }
+}); 
+```
