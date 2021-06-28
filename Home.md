@@ -3,6 +3,7 @@
 > Kaboom Events
   - addLevel
   - addEntity
+  - getTag
 
 > Player Events
   - .collides (event, callback);
