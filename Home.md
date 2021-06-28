@@ -5,13 +5,13 @@
   - addEntity
 
 > Player Events
-  - .on (event, callback);
+  - .collides (event, callback);
   - .move2d (Number Speed X);
   - .Jump (Number Speed Y)
   - .action (callback (component));
      - `component.createKey (key, callback)`
 
-> Player.collides Events
+> Player.collides Event
   - bumpLeft 
     - `non-player`
   - bumpRight 
