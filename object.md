@@ -1,4 +1,4 @@
-# obj.action
+## obj.action
 #### runs every frame when obj exists.
 ``` 
 obj.action (function () {
@@ -19,7 +19,7 @@ obj.action (function () {
 });
 ```
 
-# obj.exists & obj.Is
+## obj.exists & obj.Is
 #### check if obj exists & if obj has certain tag (s). Only available inside event obj.collides 
 ```
 obj.collides ("bumpFoot", function (obj) {
@@ -29,7 +29,7 @@ obj.collides ("bumpFoot", function (obj) {
 }); 
 ```
 
-# obj.remove ();
+## obj.remove ();
 #### remove the game obj specified from canvas.
 ```
 obj.collides ("bumpBody", function (obj) {
