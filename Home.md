@@ -11,13 +11,7 @@
   - .action (callback (component));
      - `component.createKey (key, callback)`
 
-> Player.on Events
-  - IsGrounded (); - If is on ground
-  - IsJumping (); - If is jumping.
-  - IsMoving (); - If is moving
-  - IsBumped (); - If bumped any obj. 
-
-> Player.on Event Collision.
+> Player.collides Events
   - bumpLeft 
     - `non-player`
   - bumpRight 
@@ -27,7 +21,7 @@
   - bumpHead
   - bumpFoot - If hit ground
 
-> non-player has only 3 collision events, they were specified above. Also apply for IsBumped Event.
+> non-player has only 3 collision events, they were specified above. Also applies for getBumpHeading Event.
 > collision and gravity are automatic assigned to non-player and player.
 
 
