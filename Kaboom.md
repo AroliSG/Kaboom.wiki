@@ -31,8 +31,8 @@ destroyScene ("sceneTag");
 ```
 
 ## render
-#### updates every frames until scene its destroy.
-```
+#### updates every frames until scene got destroyed.
+```js
 render (funtion () {
 });
 ```
