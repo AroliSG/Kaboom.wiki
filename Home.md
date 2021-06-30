@@ -54,7 +54,7 @@ obj.collides ("enemy", function (obj) {
 
 #### Usage
 
-```
+```js
 local K = UI.Kaboom ({
     id = "myfirst2dgame"
     Size = VectorScreen (700,500)
@@ -63,5 +63,6 @@ local K = UI.Kaboom ({
 
 - loadRoot (string) - Load the sub-roots
 - plugins (array) - add custom events
+- 
 ```
 
