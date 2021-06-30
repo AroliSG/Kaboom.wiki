@@ -27,6 +27,13 @@
  - bumpBody
  - bumpHead
  - bumpFoot
+ - sides
+ - obj Alias
+
+```
+obj.collides ("enemy", function (obj) {
+});
+```
 
 ### obj.props Event
  - .getIsJumpingStatus ();
