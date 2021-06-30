@@ -12,6 +12,7 @@
   - .Jump (Integer);
   - .Scale (Integer);
   - .remove ();
+  - .props ();
 
 ##### Events
   - .collides (event, callback);
