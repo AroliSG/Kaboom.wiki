@@ -1,6 +1,6 @@
 ## obj.action
 #### runs every frame when obj exists.
-``` 
+```js 
 obj.action (function () {
     Key ("right", function () {
         if (event == "down") 
@@ -21,7 +21,7 @@ obj.action (function () {
 
 ## obj.exists & obj.Is
 #### check if obj exists & if obj has certain tag (s). Only available inside event obj.collides 
-```
+```js
 obj.collides ("bumpFoot", function (obj) {
     if (obj.Is ("enemy") && obj.exists ()) 
        Console.Print ("Working!");
@@ -31,7 +31,7 @@ obj.collides ("bumpFoot", function (obj) {
 
 ## obj.remove ();
 #### remove the game obj specified from canvas.
-```
+```js
 obj.collides ("bumpBody", function (obj) {
     if (obj.Is ("enemy") && obj.exists ()) {                                              
         obj.remove ();  
