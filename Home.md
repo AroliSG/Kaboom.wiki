@@ -38,12 +38,14 @@ obj.collides ("enemy", function (obj) {
 ```
 
 ### obj.props Function
+> booleans
  - .getIsJumpingStatus ();
  - .getIsMovingStatus  ();
  - .getIsDestroyedStatus ();
  - .getIsFallingStatus ();
  - .getIsGroundedStatus ();
     
+> results
  - .getBumpHeading ();
  - .getHeading ();
  - .getScale ();
