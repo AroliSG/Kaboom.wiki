@@ -23,22 +23,21 @@
      - context
      - entity
 
-
 ### obj.collides Entry List
  - bumpLeft
  - bumpRight 
  - bumpBody
  - bumpHead
  - bumpFoot
- - sides
- - obj Alias
+ - bumpSides
+ - Alias
 
 ```
 obj.collides ("enemy", function (obj) {
 });
 ```
 
-### obj.props Event
+### obj.props Function
  - .getIsJumpingStatus ();
  - .getIsMovingStatus  ();
  - .getIsDestroyedStatus ();
