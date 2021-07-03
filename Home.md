@@ -30,7 +30,7 @@
  - bumpHead
  - bumpFoot
  - bumpSides
- - Alias
+ - Alias [will loop only objects with the specified alias]
 
 ```
 obj.collides ("enemy", function (obj) {
