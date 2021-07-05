@@ -6,9 +6,15 @@ Console.Print (Kaboom.getTag ("enemy"));
 
 ## scene
 #### describe a scene, and leads to your new 2d adventure!
+##### Scenes are the different stages of a game, like different levels, menu screen, and start screen etc. Everything belongs to a scene
 ```js
-scene ("sceneTag", funtion () {
-   // Your code
+scene("level1", () => {
+});
+
+scene("level2", () => {
+});
+
+scene("gameover", () => {
 });
 ```
 
