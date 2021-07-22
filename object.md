@@ -46,10 +46,7 @@ obj.collides ("bumpFoot", function (obj) {
 ## obj.remove ();
 #### remove the game obj specified from canvas.
 ```js
-obj.collides ("bumpBody", function (obj) {
-    if (obj.Is ("enemy") && obj.exists ()) {                                              
-        obj.remove ();  
-        Console.Print ("obj enemy was removed from canvas.");     
-    }
+obj.collides (, function () {                                          
+    obj.destroy2d ();   
 }); 
 ```
