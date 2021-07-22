@@ -33,11 +33,10 @@ obj.action (function () {
 });
 ```
 
-## collides;
+## obj.collides
 #### check when an obj collides with your 'player or entity'.
 ```js
-obj.collides ([entryList](https://github.com/AroliSG/Kaboom/wiki#objcollides-entry-list), function () {   
-     // check is entity 'hit' was an enemy, we can determine this when adding an alias to your entity.
+obj.collides (entryList, function () {   
     /*
         entity
         game
@@ -46,11 +45,57 @@ obj.collides ([entryList](https://github.com/AroliSG/Kaboom/wiki#objcollides-ent
 
            // This will call the element above the 'hit entity'. Check the mario sample script for more understanding of this function.
         hit.spawn ({repeats = 5}) or hit.spawn ();
-
-          
     */
+
+    // check is entity 'hit' whether or not an enemy, we can determine this when adding an alias to your entity.
     if (hit.Is ("enemy") {                                   
        hit.entity.destroy2d ();
     }   
 }); 
 ```
+[entryList](https://github.com/AroliSG/Kaboom/wiki#objcollides-entry-list), [MarioScript](https://github.com/AroliSG/Kaboom/blob/main/Examples/mario.nut)
+
+## obj.playAnim
+#### bring your game to life with anims. You can use single Id or multiples Id.
+```js
+obj.playAnim([Id]);
+
+  // play around with this 'entries'.
+obj.playAnim([Id, ...], {
+    flip        = true
+    mirror      = true
+    rotate      = "up" or "down"
+    animSpeed   = 0.5
+    Immobilized = 0 
+});
+
+```
+
+## obj.collect 
+#### use the collection to save data inside an entity.
+```js
+// returns the current element count.
+obj.collect ().size ();
+
+// returns true if the key exists, false otherwise.
+obj.collect ().has (Key);
+
+// stores the value by the key.
+obj.collect ().set (Key, Value);
+
+// returns the value by the key. null if key doesn’t exist in collection.
+obj.collect ().get (Key);
+
+// removes the value by the key.
+obj.collect ().remove (Key);
+
+// removes everything from the map.
+obj.collect ().clear ();
+
+// loop all Keys and their values
+obj.collect ().forEach (function (Key, data) {
+});
+```
+
+**Important:** for using action you need to place obj.render (), Inside the render function (); 
+
