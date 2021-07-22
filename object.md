@@ -2,6 +2,14 @@
 #### runs every frame when obj exists.
 ```js 
 obj.action (function () {
+    /*
+         entity 
+         game
+         mousePos 
+         mouseIsEnabled
+         Key (key, callback)
+    */
+
     Key ("up", function () {
         if (event == "down") entity.move2d (-5, 0); 
     });
