@@ -7,15 +7,16 @@ obj.action (function () {
          game
          mousePos 
          mouseIsEnabled
+         screenSize
          Key (key, callback)
     */
 
     Key ("up", function () {
-        if (event == "down") entity.move2d (-5, 0); 
+        if (event == "down") entity.move2d (0, -5); 
     });
  
     Key ("down", function () {
-        if (event == "down") entity.move2d (5, 0); 
+        if (event == "down") entity.move2d (0, 5); 
     });
 
     Key ("right", function () {
