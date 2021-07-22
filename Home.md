@@ -1,12 +1,17 @@
 # Welcome to the Kaboom Github
-#### kaboom uses tags to group objects and describe their behaviors, functions below all excepts 'render, getPos', accepts the 'tag' as first arguments, following a callback.
+#### kaboom uses tags to group objects and describe their behaviors.
 
 > Kaboom Events
   - addLevel
   - addEntity
   - getTag
   - getPos
+  - getParent
+  - getDistance
   - render
+  - Timeout
+  - every
+  - camShake
 
 # obj
 ##### Functions
