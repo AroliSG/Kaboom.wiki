@@ -42,27 +42,29 @@ obj.collides ("enemy", function (obj) {
 });
 ```
 
-### obj.props Function
-> booleans
+### obj.props ()
+> Booleans
  - .getIsJumpingStatus ();
  - .getIsMovingStatus  ();
- - .getIsDestroyedStatus ();
+ - .getIsScaledStatus ();
  - .getIsFallingStatus ();
  - .getIsGroundedStatus ();
+ - .getIsExists ();
     
-> results
+> Receiving data
  - .getBumpHeading ();
  - .getHeading ();
- - .getScale ();
  - .getDistance (Entity);
 
+> Editing data
+ - .spin (Integer);
+ - .Scale (Integer) or .Scale (X Integer, Y Integer);
 
 #### Usage
 
 ```js
 local K = UI.Kaboom ({
     id = "myfirst2dgame"
-    Size = VectorScreen (700,500)
     loadRoot = "kaboom/blocks/"
 });
 
