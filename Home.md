@@ -33,13 +33,21 @@
      - entity
 
 ### obj.collides Entry List
+> gravity game.
+ - bumpFoot
+ - bumpHead
+
+> no-gravity game.
+ - bumpTop
+ - bumpBottom
+
+> both
+
  - bumpLeft
  - bumpRight 
  - bumpBody
- - bumpHead
- - bumpFoot
  - bumpSides
- - Alias [will loop only objects with the specified alias]
+ - obj Alias, Like bumpBody but will only loop the specified obj.
 
 ```
 obj.collides ("enemy", function (obj) {
