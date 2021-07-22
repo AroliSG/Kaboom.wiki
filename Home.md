@@ -18,8 +18,9 @@
   - .move2d (Integer);
   - .Jump (Integer);
   - .Scale (Integer);
-  - .remove ();
+  - .destroy2d ();
   - .props ();
+  - .render ();
 
 ##### Events
   - .collides (event, callback);
