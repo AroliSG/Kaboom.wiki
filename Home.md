@@ -15,12 +15,15 @@
 
 # obj
 ##### Functions
-  - .move2d (Integer);
+  - .move2d (X Integer, Y Integer);
   - .Jump (Integer);
-  - .Scale (Integer);
   - .destroy2d ();
   - .props ();
   - .render ();
+  - .playAnim (Id, {Optional array});
+  - .collect ();
+  - .collides (Entry, callback) 
+
 
 ##### Events
   - .collides (event, callback);
