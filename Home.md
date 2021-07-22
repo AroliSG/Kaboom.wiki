@@ -36,23 +36,15 @@
 > gravity game.
  - bumpFoot
  - bumpHead
-
 > no-gravity game.
  - bumpTop
  - bumpBottom
-
 > both
-
  - bumpLeft
  - bumpRight 
  - bumpBody
  - bumpSides
  - obj Alias, Like bumpBody but will only loop the specified obj.
-
-```
-obj.collides ("enemy", function (obj) {
-});
-```
 
 ### obj.props ()
 > Booleans
