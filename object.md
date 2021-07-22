@@ -2,19 +2,24 @@
 #### runs every frame when obj exists.
 ```js 
 obj.action (function () {
-    Key ("right", function () {
-        if (event == "down") 
-            entity.move2d (5); 
+    Key ("up", function () {
+        if (event == "down") entity.move2d (-5, 0); 
     });
  
+    Key ("down", function () {
+        if (event == "down") entity.move2d (5, 0); 
+    });
+
+    Key ("right", function () {
+        if (event == "down") entity.move2d (5, 0); 
+    });
+
     Key ("left", function () {
-        if (event == "down") 
-            entity.move2d (-5); 
+        if (event == "down") entity.move2d (-5, 0); 
     });
     
     Key ("space", function () { 
-        if (event == "up") 
-            entity.Jump (150);  
+        if (event == "up") entity.Jump (150);  
     });    
 });
 ```
