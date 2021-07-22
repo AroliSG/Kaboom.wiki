@@ -54,11 +54,12 @@
  - .getIsFallingStatus ();
  - .getIsGroundedStatus ();
  - .getIsExists ();
+ - .getIsOutOfWorld ();
     
 > Receiving data
  - .getBumpHeading ();
  - .getHeading ();
- - .getDistance (Entity);
+ - .getDistance (Entity).radius (Number) or .getDistance (Entity).dist;
 
 > Editing data
  - .spin (Integer);
