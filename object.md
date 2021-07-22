@@ -33,20 +33,24 @@ obj.action (function () {
 });
 ```
 
-## obj.exists & obj.Is
-#### check if obj exists & if obj has certain tag (s). Only available inside event obj.collides 
+## collides;
+#### check when an obj collides with your 'player or entity'.
 ```js
-obj.collides ("bumpFoot", function (obj) {
-    if (obj.Is ("enemy") && obj.exists ()) 
-       Console.Print ("Working!");
-    }
-}); 
-```
+obj.collides ([entryList](https://github.com/AroliSG/Kaboom/wiki#objcollides-entry-list), function () {   
+     // check is entity 'hit' was an enemy, we can determine this when adding an alias to your entity.
+    /*
+        entity
+        game
+        hit.Is
+        hit.entity
 
-## obj.remove ();
-#### remove the game obj specified from canvas.
-```js
-obj.collides (, function () {                                          
-    obj.destroy2d ();   
+           // This will call the element above the 'hit entity'. Check the mario sample script for more understanding of this function.
+        hit.spawn ({repeats = 5}) or hit.spawn ();
+
+          
+    */
+    if (hit.Is ("enemy") {                                   
+       hit.entity.destroy2d ();
+    }   
 }); 
 ```
