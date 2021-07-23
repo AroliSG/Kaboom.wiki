@@ -76,7 +76,7 @@ obj.playAnim([Id, ...], {
 ```js
 // store value by beginning the class
 obj.collect ([ [1,"hola"], [2,0] ]);
-// and access it normally 
+// and access it normally by Key
 obj.collect ().get (1);
 
 // returns the current element count.
