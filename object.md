@@ -75,8 +75,9 @@ obj.playAnim([Id, ...], {
 #### use the collection to save data inside an entity.
 ```js
 // store value by beginning the class
-obj.collect ([ [1,0], [2,0] ]);
-and access it normally, obj.collect ().get (1);
+obj.collect ([ [1,"hola"], [2,0] ]);
+// and access it normally 
+obj.collect ().get (1);
 
 // returns the current element count.
 obj.collect ().size ();
